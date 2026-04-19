@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-
+import 'pages/login_page.dart';
+import 'pages/home_page.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -11,17 +12,17 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text('Aplikasi Flutter Pertama'),
-        ),
-        body: const Center(
-          child: Text(
-            'Halo Flutter',
-            style: TextStyle(fontSize: 24),
-          ),
-        ),
+      title: 'wireframe app',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
       ),
+
+      // 🔥 routes
+      initialRoute: '/',
+      routes: {
+        '/': (context) => const LoginPage(),
+        '/home': (context) => const HomePage(),
+      },
     );
   }
 }
