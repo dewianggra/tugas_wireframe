@@ -1,28 +1,22 @@
 import 'package:flutter/material.dart';
-import 'pages/login_page.dart';
-import 'pages/home_page.dart';
+import 'login_page.dart';
+
 void main() {
-  runApp(const MyApp());
+  runApp(const CatatanMagangApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class CatatanMagangApp extends StatelessWidget {
+  const CatatanMagangApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'wireframe app',
+      title: 'Catatan Magang',
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        primarySwatch: Colors.teal,
       ),
-
-      // 🔥 routes
-      initialRoute: '/',
-      routes: {
-        '/': (context) => const LoginPage(),
-        '/home': (context) => const HomePage(),
-      },
+      home: const LoginPage(),
     );
   }
 }
